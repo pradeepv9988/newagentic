@@ -1,0 +1,1148 @@
+[
+  {
+    "product_id": "P0001",
+    "name": "Vivo V30 5G",
+    "brand": "Vivo",
+    "category": "Mobile Phones",
+    "price": 32999,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=1",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0002",
+    "name": "Vivo Y200e 5G",
+    "brand": "Vivo",
+    "category": "Mobile Phones",
+    "price": 18999,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=2",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0003",
+    "name": "Vivo X100",
+    "brand": "Vivo",
+    "category": "Mobile Phones",
+    "price": 59999,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=3",
+    "specs": {
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "battery_mah": 5400,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0004",
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "Mobile Phones",
+    "price": 74999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=4",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 4000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0005",
+    "name": "Samsung Galaxy A55",
+    "brand": "Samsung",
+    "category": "Mobile Phones",
+    "price": 39999,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=5",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0006",
+    "name": "Samsung Galaxy M34",
+    "brand": "Samsung",
+    "category": "Mobile Phones",
+    "price": 17999,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=6",
+    "specs": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "battery_mah": 6000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0007",
+    "name": "Apple iPhone 15",
+    "brand": "Apple",
+    "category": "Mobile Phones",
+    "price": 79999,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=7",
+    "specs": {
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "battery_mah": 3349,
+      "camera_mp": 48
+    }
+  },
+  {
+    "product_id": "P0008",
+    "name": "Apple iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "Mobile Phones",
+    "price": 134900,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=8",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 3274,
+      "camera_mp": 48
+    }
+  },
+  {
+    "product_id": "P0009",
+    "name": "OnePlus 12R",
+    "brand": "OnePlus",
+    "category": "Mobile Phones",
+    "price": 45999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=9",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5500,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0010",
+    "name": "OnePlus Nord CE 4",
+    "brand": "OnePlus",
+    "category": "Mobile Phones",
+    "price": 24999,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=10",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5500,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0011",
+    "name": "Xiaomi 14 Civi",
+    "brand": "Xiaomi",
+    "category": "Mobile Phones",
+    "price": 39999,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=11",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "battery_mah": 4700,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0012",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "brand": "Xiaomi",
+    "category": "Mobile Phones",
+    "price": 25999,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=12",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5100,
+      "camera_mp": 200
+    }
+  },
+  {
+    "product_id": "P0013",
+    "name": "Realme 12 Pro+",
+    "brand": "Realme",
+    "category": "Mobile Phones",
+    "price": 29999,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=13",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0014",
+    "name": "Realme Narzo 70 Pro",
+    "brand": "Realme",
+    "category": "Mobile Phones",
+    "price": 21999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=14",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 5000,
+      "camera_mp": 100
+    }
+  },
+  {
+    "product_id": "P0015",
+    "name": "Google Pixel 8",
+    "brand": "Google",
+    "category": "Mobile Phones",
+    "price": 75999,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/smartphone?lock=15",
+    "specs": {
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "battery_mah": 4575,
+      "camera_mp": 50
+    }
+  },
+  {
+    "product_id": "P0016",
+    "name": "boAt Airdopes 141",
+    "brand": "boAt",
+    "category": "Bluetooth Earbuds",
+    "price": 1299,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=16",
+    "specs": {
+      "battery_hours": 42,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0017",
+    "name": "boAt Airdopes 383",
+    "brand": "boAt",
+    "category": "Bluetooth Earbuds",
+    "price": 1799,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=17",
+    "specs": {
+      "battery_hours": 32,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0018",
+    "name": "JBL Tune 230NC",
+    "brand": "JBL",
+    "category": "Bluetooth Earbuds",
+    "price": 3499,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=18",
+    "specs": {
+      "battery_hours": 40,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0019",
+    "name": "JBL Wave Buds",
+    "brand": "JBL",
+    "category": "Bluetooth Earbuds",
+    "price": 2299,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=19",
+    "specs": {
+      "battery_hours": 30,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0020",
+    "name": "Sony WF-C700N",
+    "brand": "Sony",
+    "category": "Bluetooth Earbuds",
+    "price": 8990,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=20",
+    "specs": {
+      "battery_hours": 20,
+      "bluetooth_version": "5.2",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0021",
+    "name": "Sony WF-1000XM5",
+    "brand": "Sony",
+    "category": "Bluetooth Earbuds",
+    "price": 24990,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=21",
+    "specs": {
+      "battery_hours": 24,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0022",
+    "name": "OnePlus Buds 3",
+    "brand": "OnePlus",
+    "category": "Bluetooth Earbuds",
+    "price": 5999,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=22",
+    "specs": {
+      "battery_hours": 44,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0023",
+    "name": "OnePlus Nord Buds 3",
+    "brand": "OnePlus",
+    "category": "Bluetooth Earbuds",
+    "price": 2299,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=23",
+    "specs": {
+      "battery_hours": 38,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0024",
+    "name": "Realme Buds T310",
+    "brand": "Realme",
+    "category": "Bluetooth Earbuds",
+    "price": 1999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=24",
+    "specs": {
+      "battery_hours": 40,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0025",
+    "name": "Noise Buds VS104",
+    "brand": "Noise",
+    "category": "Bluetooth Earbuds",
+    "price": 1299,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=25",
+    "specs": {
+      "battery_hours": 45,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0026",
+    "name": "Noise Buds Aer",
+    "brand": "Noise",
+    "category": "Bluetooth Earbuds",
+    "price": 2499,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=26",
+    "specs": {
+      "battery_hours": 40,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0027",
+    "name": "Apple AirPods 4",
+    "brand": "Apple",
+    "category": "Bluetooth Earbuds",
+    "price": 12900,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=27",
+    "specs": {
+      "battery_hours": 30,
+      "bluetooth_version": "5.3",
+      "water_resistant": false
+    }
+  },
+  {
+    "product_id": "P0028",
+    "name": "Apple AirPods Pro 2",
+    "brand": "Apple",
+    "category": "Bluetooth Earbuds",
+    "price": 24900,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=28",
+    "specs": {
+      "battery_hours": 30,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0029",
+    "name": "Samsung Galaxy Buds FE",
+    "brand": "Samsung",
+    "category": "Bluetooth Earbuds",
+    "price": 5999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=29",
+    "specs": {
+      "battery_hours": 30,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0030",
+    "name": "Skullcandy Dime 3",
+    "brand": "Skullcandy",
+    "category": "Bluetooth Earbuds",
+    "price": 2999,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/earbuds?lock=30",
+    "specs": {
+      "battery_hours": 22,
+      "bluetooth_version": "5.3",
+      "water_resistant": true
+    }
+  },
+  {
+    "product_id": "P0031",
+    "name": "Nike Dri-FIT Round Neck",
+    "brand": "Nike",
+    "category": "T-Shirts",
+    "price": 1495,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=31",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Black",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0032",
+    "name": "Nike Sportswear Tee",
+    "brand": "Nike",
+    "category": "T-Shirts",
+    "price": 1795,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=32",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "White",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0033",
+    "name": "Adidas Essentials Tee",
+    "brand": "Adidas",
+    "category": "T-Shirts",
+    "price": 1299,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=33",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Navy",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0034",
+    "name": "Adidas Originals Trefoil Tee",
+    "brand": "Adidas",
+    "category": "T-Shirts",
+    "price": 1599,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=34",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Grey Melange",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0035",
+    "name": "Puma Essential Logo Tee",
+    "brand": "Puma",
+    "category": "T-Shirts",
+    "price": 999,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=35",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Black",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0036",
+    "name": "Puma Active Tee",
+    "brand": "Puma",
+    "category": "T-Shirts",
+    "price": 899,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=36",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Red",
+      "fit": "Slim"
+    }
+  },
+  {
+    "product_id": "P0037",
+    "name": "H&M Regular Fit Cotton Tee",
+    "brand": "H&M",
+    "category": "T-Shirts",
+    "price": 599,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=37",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "White",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0038",
+    "name": "H&M Slim Fit Tee",
+    "brand": "H&M",
+    "category": "T-Shirts",
+    "price": 649,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=38",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "Beige",
+      "fit": "Slim"
+    }
+  },
+  {
+    "product_id": "P0039",
+    "name": "Levis Graphic Crew Tee",
+    "brand": "Levis",
+    "category": "T-Shirts",
+    "price": 1199,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=39",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Blue",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0040",
+    "name": "Levis Classic Fit Tee",
+    "brand": "Levis",
+    "category": "T-Shirts",
+    "price": 1099,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=40",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Olive",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0041",
+    "name": "Roadster Solid Round Neck Tee",
+    "brand": "Roadster",
+    "category": "T-Shirts",
+    "price": 499,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=41",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Maroon",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0042",
+    "name": "Roadster Printed Tee",
+    "brand": "Roadster",
+    "category": "T-Shirts",
+    "price": 549,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=42",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Black",
+      "fit": "Slim"
+    }
+  },
+  {
+    "product_id": "P0043",
+    "name": "UrbanFit Cotton Basic Tee",
+    "brand": "UrbanFit",
+    "category": "T-Shirts",
+    "price": 449,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=43",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Navy Blue",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0044",
+    "name": "Van Heusen Polo Tee",
+    "brand": "Van Heusen",
+    "category": "T-Shirts",
+    "price": 1399,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=44",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "White",
+      "fit": "Slim"
+    }
+  },
+  {
+    "product_id": "P0045",
+    "name": "US Polo Half Sleeve Polo",
+    "brand": "US Polo",
+    "category": "T-Shirts",
+    "price": 1599,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/tshirt?lock=45",
+    "specs": {
+      "sizes_available": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "color": "Green",
+      "fit": "Regular"
+    }
+  },
+  {
+    "product_id": "P0046",
+    "name": "Wildcraft Wolf 30L Backpack",
+    "brand": "Wildcraft",
+    "category": "Bags",
+    "price": 1799,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=46",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 30,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0047",
+    "name": "Wildcraft Voyager Duffel",
+    "brand": "Wildcraft",
+    "category": "Bags",
+    "price": 2499,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=47",
+    "specs": {
+      "bag_type": "Duffel",
+      "capacity_litres": 45,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0048",
+    "name": "American Tourister Airo Backpack",
+    "brand": "American Tourister",
+    "category": "Bags",
+    "price": 1599,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=48",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 32,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0049",
+    "name": "American Tourister Zing Sling Bag",
+    "brand": "American Tourister",
+    "category": "Bags",
+    "price": 899,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=49",
+    "specs": {
+      "bag_type": "Sling",
+      "capacity_litres": 5,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0050",
+    "name": "Skybags Footloose Backpack",
+    "brand": "Skybags",
+    "category": "Bags",
+    "price": 1299,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=50",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 28,
+      "material": "Nylon"
+    }
+  },
+  {
+    "product_id": "P0051",
+    "name": "Skybags Helix Trolley",
+    "brand": "Skybags",
+    "category": "Bags",
+    "price": 4499,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=51",
+    "specs": {
+      "bag_type": "Trolley",
+      "capacity_litres": 65,
+      "material": "Polycarbonate"
+    }
+  },
+  {
+    "product_id": "P0052",
+    "name": "Puma Deck Backpack",
+    "brand": "Puma",
+    "category": "Bags",
+    "price": 1699,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=52",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 25,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0053",
+    "name": "Nike Brasilia Backpack",
+    "brand": "Nike",
+    "category": "Bags",
+    "price": 2199,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=53",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 24,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0054",
+    "name": "Adidas Classic Backpack",
+    "brand": "Adidas",
+    "category": "Bags",
+    "price": 1999,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=54",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 26,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0055",
+    "name": "Fastrack Urban Sling",
+    "brand": "Fastrack",
+    "category": "Bags",
+    "price": 799,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=55",
+    "specs": {
+      "bag_type": "Sling",
+      "capacity_litres": 4,
+      "material": "PU Leather"
+    }
+  },
+  {
+    "product_id": "P0056",
+    "name": "HP 15.6 inch Laptop Backpack",
+    "brand": "HP",
+    "category": "Bags",
+    "price": 1499,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=56",
+    "specs": {
+      "bag_type": "Laptop Backpack",
+      "capacity_litres": 22,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0057",
+    "name": "Dell Essential Backpack",
+    "brand": "Dell",
+    "category": "Bags",
+    "price": 1899,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=57",
+    "specs": {
+      "bag_type": "Laptop Backpack",
+      "capacity_litres": 20,
+      "material": "Polyester"
+    }
+  },
+  {
+    "product_id": "P0058",
+    "name": "Lavie Women's Tote Bag",
+    "brand": "Lavie",
+    "category": "Bags",
+    "price": 1299,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=58",
+    "specs": {
+      "bag_type": "Tote",
+      "capacity_litres": 12,
+      "material": "PU Leather"
+    }
+  },
+  {
+    "product_id": "P0059",
+    "name": "Caprese Sling Handbag",
+    "brand": "Caprese",
+    "category": "Bags",
+    "price": 1499,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=59",
+    "specs": {
+      "bag_type": "Sling",
+      "capacity_litres": 6,
+      "material": "PU Leather"
+    }
+  },
+  {
+    "product_id": "P0060",
+    "name": "TrailPack Travel Backpack",
+    "brand": "TrailPack",
+    "category": "Bags",
+    "price": 2299,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/backpack?lock=60",
+    "specs": {
+      "bag_type": "Backpack",
+      "capacity_litres": 40,
+      "material": "Ripstop Nylon"
+    }
+  },
+  {
+    "product_id": "P0061",
+    "name": "Anker PowerLine III USB-C",
+    "brand": "Anker",
+    "category": "Cables & Chargers",
+    "price": 799,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=61",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.8,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0062",
+    "name": "Anker PowerLine Lightning",
+    "brand": "Anker",
+    "category": "Cables & Chargers",
+    "price": 999,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=62",
+    "specs": {
+      "connector_type": "Lightning",
+      "length_m": 0.9,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0063",
+    "name": "boAt Deuce USB-C",
+    "brand": "boAt",
+    "category": "Cables & Chargers",
+    "price": 399,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=63",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.5,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0064",
+    "name": "boAt Micro USB Cable",
+    "brand": "boAt",
+    "category": "Cables & Chargers",
+    "price": 249,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=64",
+    "specs": {
+      "connector_type": "Micro-USB",
+      "length_m": 1.5,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0065",
+    "name": "Portronics Konnect Spydr USB-C",
+    "brand": "Portronics",
+    "category": "Cables & Chargers",
+    "price": 349,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=65",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0066",
+    "name": "Ambrane 60W Fast Charging Cable",
+    "brand": "Ambrane",
+    "category": "Cables & Chargers",
+    "price": 299,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=66",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0067",
+    "name": "Ambrane Lightning Cable",
+    "brand": "Ambrane",
+    "category": "Cables & Chargers",
+    "price": 449,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=67",
+    "specs": {
+      "connector_type": "Lightning",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0068",
+    "name": "Realme SuperDart Charge Cable",
+    "brand": "Realme",
+    "category": "Cables & Chargers",
+    "price": 349,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=68",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0069",
+    "name": "Samsung 25W USB-C Cable",
+    "brand": "Samsung",
+    "category": "Cables & Chargers",
+    "price": 599,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=69",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0070",
+    "name": "Apple USB-C Charge Cable",
+    "brand": "Apple",
+    "category": "Cables & Chargers",
+    "price": 1900,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=70",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0071",
+    "name": "Mi Braided USB-C Cable",
+    "brand": "Mi",
+    "category": "Cables & Chargers",
+    "price": 299,
+    "rating": 3.9,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=71",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0072",
+    "name": "Syska Micro USB Cable",
+    "brand": "Syska",
+    "category": "Cables & Chargers",
+    "price": 199,
+    "rating": 4.2,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=72",
+    "specs": {
+      "connector_type": "Micro-USB",
+      "length_m": 1.0,
+      "fast_charging": false
+    }
+  },
+  {
+    "product_id": "P0073",
+    "name": "Zebronics USB-C to USB-C Cable",
+    "brand": "Zebronics",
+    "category": "Cables & Chargers",
+    "price": 249,
+    "rating": 4.4,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=73",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0074",
+    "name": "FastCharge USB-C Cable",
+    "brand": "FastCharge",
+    "category": "Cables & Chargers",
+    "price": 349,
+    "rating": 4.7,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=74",
+    "specs": {
+      "connector_type": "USB-C",
+      "length_m": 1.2,
+      "fast_charging": true
+    }
+  },
+  {
+    "product_id": "P0075",
+    "name": "Croma Lightning to USB Cable",
+    "brand": "Croma",
+    "category": "Cables & Chargers",
+    "price": 599,
+    "rating": 3.6,
+    "image_url": "https://loremflickr.com/400/400/usb-cable?lock=75",
+    "specs": {
+      "connector_type": "Lightning",
+      "length_m": 1.0,
+      "fast_charging": true
+    }
+  }
+]

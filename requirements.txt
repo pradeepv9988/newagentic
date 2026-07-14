@@ -1,0 +1,6 @@
+# Core app
+streamlit>=1.35.0
+
+# Used only by scripts/generate_product_images.py to create offline
+# placeholder product photos (not needed at app runtime once images exist)
+Pillow>=10.0.0
